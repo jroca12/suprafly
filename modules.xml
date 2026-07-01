@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-828394271/@capacitor.android.capacitor-android.iml" filepath="$PROJECT_DIR$/.idea/modules/-828394271/@capacitor.android.capacitor-android.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-828394271/@capacitor.android.capacitor-android.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/-828394271/@capacitor.android.capacitor-android.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-828394271/@capacitor.android.capacitor-android.main.iml" filepath="$PROJECT_DIR$/.idea/modules/-828394271/@capacitor.android.capacitor-android.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-828394271/@capacitor.android.capacitor-android.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/-828394271/@capacitor.android.capacitor-android.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1477940268/filesystem.android.capacitor-filesystem.iml" filepath="$PROJECT_DIR$/.idea/modules/1477940268/filesystem.android.capacitor-filesystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1477940268/filesystem.android.capacitor-filesystem.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/1477940268/filesystem.android.capacitor-filesystem.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1477940268/filesystem.android.capacitor-filesystem.main.iml" filepath="$PROJECT_DIR$/.idea/modules/1477940268/filesystem.android.capacitor-filesystem.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/1477940268/filesystem.android.capacitor-filesystem.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/1477940268/filesystem.android.capacitor-filesystem.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-683548034/share.android.capacitor-share.iml" filepath="$PROJECT_DIR$/.idea/modules/-683548034/share.android.capacitor-share.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-683548034/share.android.capacitor-share.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/-683548034/share.android.capacitor-share.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-683548034/share.android.capacitor-share.main.iml" filepath="$PROJECT_DIR$/.idea/modules/-683548034/share.android.capacitor-share.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-683548034/share.android.capacitor-share.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/-683548034/share.android.capacitor-share.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/suprafly-android-wrapper.android.iml" filepath="$PROJECT_DIR$/.idea/modules/suprafly-android-wrapper.android.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/suprafly-android-wrapper.android.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/suprafly-android-wrapper.android.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/suprafly-android-wrapper.android.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/suprafly-android-wrapper.android.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/suprafly-android-wrapper.android.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/suprafly-android-wrapper.android.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/suprafly-android-wrapper.android.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/suprafly-android-wrapper.android.app.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/capacitor-cordova-android-plugins/suprafly-android-wrapper.android.capacitor-cordova-android-plugins.iml" filepath="$PROJECT_DIR$/.idea/modules/capacitor-cordova-android-plugins/suprafly-android-wrapper.android.capacitor-cordova-android-plugins.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/capacitor-cordova-android-plugins/suprafly-android-wrapper.android.capacitor-cordova-android-plugins.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/capacitor-cordova-android-plugins/suprafly-android-wrapper.android.capacitor-cordova-android-plugins.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/capacitor-cordova-android-plugins/suprafly-android-wrapper.android.capacitor-cordova-android-plugins.main.iml" filepath="$PROJECT_DIR$/.idea/modules/capacitor-cordova-android-plugins/suprafly-android-wrapper.android.capacitor-cordova-android-plugins.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/capacitor-cordova-android-plugins/suprafly-android-wrapper.android.capacitor-cordova-android-plugins.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/capacitor-cordova-android-plugins/suprafly-android-wrapper.android.capacitor-cordova-android-plugins.unitTest.iml" />
+    </modules>
+  </component>
+</project>
